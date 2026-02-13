@@ -1,5 +1,12 @@
 def analizar(lista):
-    pass
+    suma= sum(lista)
+    mayor= max(lista)
+              
+    return {
+        "suma": suma,
+        "mayor": mayor,
+    }
+    
 
 
 if __name__ == "__main__":
